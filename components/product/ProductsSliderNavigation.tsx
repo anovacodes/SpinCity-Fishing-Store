@@ -32,6 +32,7 @@ const ProductsSwiperNavigation = () => {
                     transition-opacity
                 "
                 onClick={() => swiper.slidePrev()}
+                aria-label="Scroll left"
             >
                 <span className="opacity-0 group-hover:opacity-100 transition-opacity -mt-12">
                     <FiChevronLeft size={45} />
@@ -60,6 +61,7 @@ const ProductsSwiperNavigation = () => {
                     transition-opacity
                 "
                 onClick={() => swiper.slideNext()}
+                aria-label="Scroll right"
             >
                 <span className="opacity-0 group-hover:opacity-100 transition-opacity">
                     <FiChevronRight size={45} />

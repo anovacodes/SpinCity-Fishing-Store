@@ -63,6 +63,7 @@ const AddToWishlistButton: FC<AddToWishlistButtonProps> = ({ handle, currentUser
         <button
             type="button"
             className="absolute top-0 left-0 z-20 cursor-pointer"
+            aria-label="Add to wish list"
             onClick={() => handleWishlistButtonClick(handle)}
         >
             {currentUser?.wishlist?.productHandles.includes(handle) ? (
