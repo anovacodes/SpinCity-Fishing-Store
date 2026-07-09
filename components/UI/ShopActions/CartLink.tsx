@@ -13,7 +13,7 @@ const CartLink = () => {
 
     return (
         <div className="relative">
-            <Link href="/profile/cart" className="text-neutral-400 hover:text-neutral-500 transition-colors">
+            <Link href="/profile/cart" className="text-neutral-500 hover:text-neutral-700 transition-colors">
                 <div
                     className={`
                         absolute 

@@ -13,7 +13,7 @@ const LocationInfo: FC<LocationInfoProps> = ({ location }) => {
             {location && (
                 <Link
                     href="/pages/contacts"
-                    className="flex items-center gap-2 text-neutral-400 hover:text-neutral-500 transition-colors"
+                    className="flex items-center gap-2 text-neutral-500 hover:text-neutral-700 transition-colors"
                 >
                     <IoLocationOutline size={28} />
                     <span>

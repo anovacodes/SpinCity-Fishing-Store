@@ -28,7 +28,7 @@ const BlogsListItem = ({ articleEdge }: { articleEdge: ArticleEdge }) => {
                             {article.title}
                         </h4>
                     </Link>
-                    <p className={`${roboto.className} text-neutral-400 mb-4 line-clamp-4`}>{article.content}</p>
+                    <p className={`${roboto.className} text-neutral-500 mb-4 line-clamp-4`}>{article.content}</p>
                 </div>
 
                 <div className="text-sm text-right text-neutral-500 font-medium">

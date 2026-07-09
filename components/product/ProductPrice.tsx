@@ -36,7 +36,7 @@ const ProductPrice: FC<ProductPriceProps> = ({ size, discountExists, minVariantP
                     className={`
                         ${size === "big" ? "text-lg md:text-base" : "text-sm"}
                         font-medium 
-                        text-neutral-400 
+                        text-neutral-500 
                         line-through    
                     `}
                 >

@@ -74,25 +74,13 @@ const CatalogTopItem: FC<CatalogTopItem> = ({ item }) => {
                 </Link>
 
                 {item.items.length > 0 && (
-                    <span
-                        className=" text-neutral-500 top-5 md:hidden"
-                        onClick={handleClick}
-                    >
-                        {isActive ? (
-                            <FiChevronUp size={32} />
-                        ) : (
-                            <FiChevronDown size={32} />
-                        )}
+                    <span className=" text-neutral-500 top-5 md:hidden" onClick={handleClick}>
+                        {isActive ? <FiChevronUp size={32} /> : <FiChevronDown size={32} />}
                     </span>
                 )}
             </div>
 
-            <CatalogMenu
-                isActive={isActive}
-                items={item.items}
-                width={width}
-                mainCollectionPathname={pathname}
-            />
+            <CatalogMenu isActive={isActive} items={item.items} width={width} mainCollectionPathname={pathname} />
         </li>
     )
 }

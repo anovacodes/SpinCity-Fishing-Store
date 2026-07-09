@@ -77,7 +77,7 @@ const CatalogMenu: FC<CatalogMenuProps> = ({ isActive, items = [], width, mainCo
                                                 <li key={i.id} className="w-full">
                                                     <Link
                                                         href={targetUrl}
-                                                        className="inline-block py-[2px] pl-6 md:pl-0 text-neutral-400 hover:text-neutral-500 transition-colors"
+                                                        className="inline-block py-[2px] pl-6 md:pl-0 text-neutral-500 hover:text-neutral-400 transition-colors"
                                                         onClick={(event) => {
                                                             event.preventDefault()
                                                             onClose()

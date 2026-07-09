@@ -22,7 +22,7 @@ const ShopActions: FC<ShopActionsProps> = ({ currentUser }) => {
                 <BiSolidUser size={28} />
             </Link>
 
-            <Link href="/profile/wishlist" className="text-neutral-400 hover:text-neutral-500 transition-colors">
+            <Link href="/profile/wishlist" className="text-neutral-500 hover:text-neutral-700 transition-colors">
                 <AiOutlineHeart size={28} />
             </Link>
 
