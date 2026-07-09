@@ -95,7 +95,7 @@ const ProductSearch = () => {
                     pr-5
                     text-sm
                     text-neutral-500
-                    placeholder:text-neutral-300
+                    placeholder:text-neutral-400
                     focus:outline-none
                     focus:border-neutral-400
                     transition-colors

@@ -21,7 +21,7 @@ const Footer = async () => {
                     <li>
                         <h4 className="text-lg font-bold text-neutral-700 mb-[45px]">Contacts</h4>
 
-                        <ul className={`${roboto.className} text-neutral-400 flex flex-col gap-5`}>
+                        <ul className={`${roboto.className} text-neutral-500 flex flex-col gap-5`}>
                             <li className="flex items-center gap-3">
                                 <div className="min-w-[23px]">
                                     <LuHome size={23} />
@@ -36,7 +36,7 @@ const Footer = async () => {
                                 </div>
 
                                 <Link
-                                    className="hover:text-neutral-600 transition-colors"
+                                    className="hover:text-neutral-700 transition-colors"
                                     href={`tel:${location?.address?.phone || ""}`}
                                 >
                                     {location?.address?.phone || "Phone not specified"}
@@ -49,7 +49,7 @@ const Footer = async () => {
                                 </div>
 
                                 <Link
-                                    className="hover:text-neutral-600 transition-colors"
+                                    className="hover:text-neutral-700 transition-colors"
                                     href="mailto:spincity2023@gmail.com"
                                 >
                                     anovacodes@gmail.com
@@ -70,7 +70,7 @@ const Footer = async () => {
                                         return (
                                             <li key={i.title}>
                                                 <Link
-                                                    className={`${roboto.className} text-neutral-400 hover:text-neutral-600 transition-colors`}
+                                                    className={`${roboto.className} text-neutral-500 hover:text-neutral-700 transition-colors`}
                                                     href={url.pathname === "/pages/blog" ? "/blog" : url.pathname}
                                                 >
                                                     {i.title}
@@ -86,9 +86,9 @@ const Footer = async () => {
                     <li className="sm:col-start-1 sm:col-end-3 xl:col-auto">
                         <h4 className="text-lg font-bold text-neutral-700 mb-[45px]">Our guarantees</h4>
 
-                        <div className={`${roboto.className} text-neutral-400`}>
+                        <div className={`${roboto.className} text-neutral-500`}>
                             Unhappy with your purchase? You can{" "}
-                            <Link href="/pages/return" className="text-neutral-600 hover:underline">
+                            <Link href="/pages/return" className="text-neutral-700 hover:underline">
                                 return
                             </Link>{" "}
                             it within 30 days from the date of receipt

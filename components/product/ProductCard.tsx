@@ -67,7 +67,7 @@ const ProductCard: FC<ProductCardProps> = ({ product, sectionType, currentUser, 
                 </Link>
 
                 <ul
-                    className={`${roboto.className} text-sm font-medium text-neutral-400 grid grid-cols-2 gap-1 h-11 overflow-hidden`}
+                    className={`${roboto.className} text-sm font-medium text-neutral-500 grid grid-cols-2 gap-1 h-11 overflow-hidden`}
                 >
                     {metafields.map((item) => {
                         if (item) {
@@ -88,7 +88,7 @@ const ProductCard: FC<ProductCardProps> = ({ product, sectionType, currentUser, 
 
                     <Link
                         href={`/products/${handle}`}
-                        className={`${roboto.className} text-sm text-neutral-400 -mb-[2px] hover:underline`}
+                        className={`${roboto.className} text-sm text-neutral-500 -mb-[2px] hover:underline`}
                     >
                         {reviewsSummary ? reviewsSummary.count : 0}
                     </Link>

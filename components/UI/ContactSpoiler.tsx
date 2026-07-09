@@ -16,7 +16,7 @@ const ContactSpoiler = () => {
     })
 
     return (
-        <div className="group flex items-center gap-2 text-neutral-400">
+        <div className="group flex items-center gap-2 text-neutral-500">
             <FiPhone size={28} />
             <div className="relative">
                 <Link href={`tel:${clearPhones[0]}`} className="hover:text-rose-600 transition-colors">
