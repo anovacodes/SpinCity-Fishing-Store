@@ -11,6 +11,7 @@ const Logo = async () => {
 
     return (
         <Link href="/" className="inline-block">
+            <span className="sr-only">Go to home page</span>
             <Image
                 className="max-w-[183px]"
                 width={width}

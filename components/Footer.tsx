@@ -89,6 +89,7 @@ const Footer = async () => {
                         <div className={`${roboto.className} text-neutral-500`}>
                             Unhappy with your purchase? You can{" "}
                             <Link href="/pages/return" className="text-neutral-700 hover:underline">
+                                <span className={"sr-only"}>Go to the return page</span>
                                 return
                             </Link>{" "}
                             it within 30 days from the date of receipt

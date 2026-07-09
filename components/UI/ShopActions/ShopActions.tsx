@@ -19,10 +19,12 @@ const ShopActions: FC<ShopActionsProps> = ({ currentUser }) => {
                     transition-colors
                 `}
             >
+                <span className="sr-only">Open profile</span>
                 <BiSolidUser size={28} />
             </Link>
 
             <Link href="/profile/wishlist" className="text-neutral-500 hover:text-neutral-700 transition-colors">
+                <span className="sr-only">Open wishlist</span>
                 <AiOutlineHeart size={28} />
             </Link>
 
